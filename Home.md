@@ -1,1 +1,19 @@
-Welcome to the 2025-PO-Infomon wiki!
+## Bienvenue sur le Wiki de Infomon ! 
+
+C'est un projet des Portes ouvertes dans le thème de la cybersécurité. Le jeu sera un catch and collection comme pokémon qui est fait sur le moteur Unity et des technologie NFC. M.Parrate est le Scrum master de ce projet Scrum.
+
+Le projet donnera possibilité de : 
+- capturer des infomons
+- Collectionner ses derniers
+- Avoir accès à un interface simple et beau pour un publique tout âge
+- Pouvoir expérimenter la technologie de la RA
+- acquérir des connaissance informatique dans une espace ludique
+
+## Voici les pages du Wiki : 
+
+[Doc technique](url)
+
+[Déroulement du stand](url)
+
+[Information de base](url)
+
