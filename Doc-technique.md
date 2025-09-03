@@ -75,10 +75,6 @@ Les panels s'activent et se désactivent via des boutons et des scripts qui les 
 
 ## Tag NFC
 
-Les tag NFC sont scanner nativement par les téléphone mais pour que unity capte les signaux NFC il faut traduire les signale vers Unity via un plugin kotline. Le plugin est un .AAR qui permet de tourner efficacement sur mobile.
-
-(attente de doxygène pour le plugin)
-
 Notre jeu **Pokémon en réalité augmentée** a pour objectif de réduire au maximum la barrière entre l’imaginaire et le réel.  
 
 Dans ce but, nous avons pensé à recréer les fameuses **“hautes herbes”** qui, dans les jeux de la licence, permettent de rencontrer des Pokémon.  
@@ -90,6 +86,12 @@ La fausse haute herbe en plastique sera donc un **moyen de rencontrer des Infomo
 
 ---
 
+Les tag NFC sont scanner nativement par les téléphone mais pour que unity capte les signaux NFC il faut traduire les signale vers Unity via un plugin kotline. Le plugin est un .AAR qui permet de tourner efficacement sur mobile.
+
+(attente de doxygène pour le plugin)
+
+---
+
 ## Mise en pratique
 
 - L'utilisateur fouille dans les hautes herbes avec son téléphone.  
@@ -98,5 +100,6 @@ La fausse haute herbe en plastique sera donc un **moyen de rencontrer des Infomo
   - 📳 une **vibration du téléphone**  
   - 💡 un **flash lumineux**  
   - 🔊 un **effet sonore**  
+![Exemple de fonctionnement](<img width="945" height="549" alt="image" src="https://github.com/user-attachments/assets/b31254b1-9e44-4dab-bbc9-d8edb9251814" />)
 
 
