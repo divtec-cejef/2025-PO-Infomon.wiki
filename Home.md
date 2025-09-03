@@ -11,9 +11,9 @@ Le projet donnera possibilité de :
 
 ## Voici les pages du Wiki : 
 
-[Doc technique](url)
+[Doc technique](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique)
 
-[Déroulement du stand](url)
+[Déroulement du stand](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/D%C3%A9roulement-du-stand)
 
-[Information de base](url)
+[Information de base](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Information-de-base-du-stand)
 
