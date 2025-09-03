@@ -2,11 +2,11 @@
 
 Table des matières : 
 
-[Infomon](url)
+[Infomon](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#infomon)
 
-[Unity](url)
+[Unity](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#unity)
 
-[Script](url)
+[Script](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#script)
 
 [Tag NFC](url)
 
@@ -71,5 +71,12 @@ Les panels s'activent et se désactivent via des boutons et des scripts qui les 
 
 ## Script
 
+(attente de passage par doxygène des scripts)
+
+## Tag NFC
+
+Les tag NFC sont scanner nativement par les téléphone mais pour que unity capte les signaux NFC il faut traduire les signale vers Unity via un plugin kotline. Le plugin est un .AAR qui permet de tourner efficacement sur mobile.
+
+(attente de doxygène pour le plugin)
 
 
