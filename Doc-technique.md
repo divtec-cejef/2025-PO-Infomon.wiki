@@ -79,4 +79,24 @@ Les tag NFC sont scanner nativement par les téléphone mais pour que unity capt
 
 (attente de doxygène pour le plugin)
 
+Notre jeu **Pokémon en réalité augmentée** a pour objectif de réduire au maximum la barrière entre l’imaginaire et le réel.  
+
+Dans ce but, nous avons pensé à recréer les fameuses **“hautes herbes”** qui, dans les jeux de la licence, permettent de rencontrer des Pokémon.  
+
+Pour cela, de la **fausse haute herbe en plastique** sera disposée sur les tables, dans lesquelles seront cachés des **autocollants NFC**.  
+Une fois en contact avec le téléphone de l'utilisateur, ces autocollants déclencheront une **phase de capture** contre un Infomon.  
+
+La fausse haute herbe en plastique sera donc un **moyen de rencontrer des Infomons**.  
+
+---
+
+## Mise en pratique
+
+- L'utilisateur fouille dans les hautes herbes avec son téléphone.  
+- Si un **autocollant NFC** est trouvé, une **phase de capture** contre un **Infomon aléatoire** est lancée.  
+- L'utilisateur est prévenu par :  
+  - 📳 une **vibration du téléphone**  
+  - 💡 un **flash lumineux**  
+  - 🔊 un **effet sonore**  
+
 
