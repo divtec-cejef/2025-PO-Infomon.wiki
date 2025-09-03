@@ -8,7 +8,7 @@ Table des matières :
 
 [Script](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#script)
 
-[Tag NFC](url)
+[Tag NFC](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#tag-nfc
 
 ## Infomon
 
