@@ -100,6 +100,6 @@ Les tag NFC sont scanner nativement par les téléphone mais pour que unity capt
   - 📳 une **vibration du téléphone**  
   - 💡 un **flash lumineux**  
   - 🔊 un **effet sonore**  
-![Exemple de fonctionnement](<img width="945" height="549" alt="image" src="https://github.com/user-attachments/assets/b31254b1-9e44-4dab-bbc9-d8edb9251814" />)
+![Exemple de fonctionnement](https://github.com/user-attachments/assets/b31254b1-9e44-4dab-bbc9-d8edb9251814")
 
 
