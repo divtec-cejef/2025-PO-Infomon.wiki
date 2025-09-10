@@ -1,13 +1,13 @@
 ## Bienvenue sur le Wiki de Infomon ! 
 
-C'est un projet des Portes ouvertes dans le thème de la cybersécurité. Le jeu sera un catch and collection comme pokémon qui est fait sur le moteur Unity et des technologie NFC. M.Parrate est le Scrum master de ce projet Scrum.
+C'est un projet des Portes ouvertes dans le thème de la cybersécurité. Le jeu sera un catch and collection comme pokémon qui est fait sur le moteur Unity et des technologie NFC. M.Paratte est le Scrum master de ce projet Scrum.
 
-Le projet donnera possibilité de : 
+Le projet donnera la possibilité de : 
 - capturer des infomons
-- Collectionner ses derniers
-- Avoir accès à un interface simple et beau pour un publique tout âge
-- Pouvoir expérimenter la technologie de la RA
-- acquérir des connaissance informatique dans une espace ludique
+- collectionner ses derniers
+- avoir accès à une interface simple et belle pour un public de tout âge
+- pouvoir expérimenter la technologie de la RA
+- acquérir des connaissances informatiques dans un espace ludique
 
 ## Voici les pages du Wiki : 
 
