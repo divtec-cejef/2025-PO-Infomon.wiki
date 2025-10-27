@@ -14,7 +14,7 @@ Capture-les et collectionne-les dans ton **Infodex** pour les analyser et permet
 |---------------|-----------------------------------|
 | Téléphone     | 3–4                               |
 | Réseau privé  | 1                                 |
-| Tag NFC       | ??                                |
+| Tag NFC       | environ 10-15                                |
 | Un grand écran| 1                                 |
 | Fausse herbe  | Suffisant pour plusieurs tables   |
 
