@@ -12,9 +12,9 @@ Table des matières :
 
 ## Infomon
 
-Les infomons sont modélisés depuis Blockbench mais tout les objets qui possèdent l'extension .FBX peuvent être utilisé 
+Les infomons sont modélisés depuis Blockbench mais tout les objets qui possèdent l'extension **.fbx** peuvent être utilisé 
 pour implémenter de nouveaux Infomons il faut donc :
-* un .FBX
+* un .fbx
 * la texture du modèle (souvent en .png)
 * Une description, le cas réel de l'infomon
 
@@ -53,13 +53,13 @@ Notre jeu **Pokémon en réalité augmentée** a pour objectif de réduire au ma
 Dans ce but, nous avons pensé à recréer les fameuses **“Grotte de pokémons”** qui, dans les jeux de la licence, permettent de rencontrer des Pokémons.  
 
 Pour cela, de la **Une grotte faite en imprimente 3D** sera disposée sur les tables, dans lesquelles seront cachés des **autocollants NFC**.  
-Une fois en contact avec les téléphones mis à disposition, ces autocollants déclencheront une **phase de capture** contre un Infomon.  
+Une fois en contact avec les téléphones mis à disposition, ses autocollants déclencheront une **phase de capture** contre un Infomon.  
 
 La fausse Grotte en plastique sera donc un **moyen de rencontrer des Infomons**.  
 
 ---
 
-Les tags NFC sont scannés nativement par les téléphones mais pour que unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin kotline. Le plugin est un .AAR qui permet de tourner efficacement sur mobile.
+Les tags NFC sont scannés nativement par les téléphones mais pour que unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin kotline. Le plugin est un **.aar** qui permet de tourner efficacement sur mobile.
 
 (attente de doxygène pour le plugin)
 
