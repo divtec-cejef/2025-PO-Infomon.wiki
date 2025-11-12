@@ -30,7 +30,6 @@ Dans Unity le projet contient une architecture simple et compréhensible rapidem
 
 Chaque menu est géré via l'aide d'un panel. Il y a : 
 * un panel pour la recherche
-* un panel pour la boutique d'Infocube
 * un panel pour l'Infodex
 * un panel pour la fiche technique des Infomons
 
@@ -45,6 +44,8 @@ Les scripts sont séparé en plusieurs partie.
 * Script de fonctionnement du jeux
 * Script d'input du joueurs
 * Script de passage d'information et de réglage de bug
+* Script de captage de NFC
+* Script de débug et de Stockage
 
 ## Tag NFC
 
@@ -61,7 +62,7 @@ La fausse Grotte en plastique sera donc un **moyen de rencontrer des Infomons**.
 
 Les tags NFC sont scannés nativement par les téléphones mais pour que unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin kotline. Le plugin est un **.aar** qui permet de tourner efficacement sur mobile.
 
-(attente de doxygène pour le plugin)
+Le plugin est uniquement là pour intercepter la commande "Backpack" depuis les tags NFC pour pouvoir utiliser cette appel il faut dans la logique du jeux travail sur ça.
 
 ---
 
@@ -71,6 +72,5 @@ Les tags NFC sont scannés nativement par les téléphones mais pour que unity c
 - Si un **autocollant NFC** est trouvé, une **phase de capture** contre un **Infomon aléatoire** est lancée.  
 - L'utilisateur est prévenu par :  
   - 📳 une **vibration du téléphone**  
-  - 💡 un **flash lumineux**  
   - 🔊 un **effet sonore**  
 ![Exemple de fonctionnement](https://github.com/user-attachments/assets/b31254b1-9e44-4dab-bbc9-d8edb9251814)
