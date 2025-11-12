@@ -43,27 +43,8 @@ TypeText | Type affiché
 statBarPrefab | Prefab utilisé pour chaque statistique
 statsParent | Parent des barres de stats
 
-<h2>API Publique</h2>
-<pre><code class="language-csharp">public void DisplayInfomon(InfomonData data)
-public void LaunchARScene()
-</code></pre>
-
-<h3><code>DisplayInfomon()</code></h3>
-<p>Remplit l’interface avec les données d’un <code>InfomonData</code> et génère ses barres de statistiques avec couleurs personnalisées selon le type.</p>
-
 <h3><code>LaunchARScene()</code></h3>
 <p>Sauvegarde le nom de l’Infomon sélectionné dans <code>PlayerPrefs</code> et charge la scène <code>ARPlaceScene</code>.</p>
-
-<h2>Couleurs par type de statistique</h2>
-<pre><code>• Attack  → Rouge
-• Defense → Bleu clair
-• HP      → Vert
-• Speed   → Violet
-</code></pre>
-
-<h2>Exemple d’intégration</h2>
-<pre><code class="language-csharp">FindFirstObjectByType&lt;InfomonDisplay&gt;().DisplayInfomon(selectedData);
-</code></pre>
 
 <h2>PlayerPrefs utilisés</h2>
 <ul>
