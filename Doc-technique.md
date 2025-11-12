@@ -10,6 +10,8 @@ Table des matières :
 
 [Tag NFC](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#tag-nfc)
 
+[Fonctionnalité]((https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#fonctionnalite)
+
 ## Infomon
 
 Les infomons sont modélisés depuis Blockbench mais tout les objets qui possèdent l'extension **.fbx** peuvent être utilisé 
@@ -74,3 +76,6 @@ Le plugin est uniquement là pour intercepter la commande "Backpack" depuis les 
   - 📳 une **vibration du téléphone**  
   - 🔊 un **effet sonore**  
 ![Exemple de fonctionnement](https://github.com/user-attachments/assets/b31254b1-9e44-4dab-bbc9-d8edb9251814)
+---
+##Fonctionnalité
+
