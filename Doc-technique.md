@@ -41,13 +41,17 @@ Les panels s'activent et se désactivent via des boutons et des scripts qui les 
 
 Les scripts sont séparé en plusieurs partie.
 
-* Script d'affichage dynamique
-* Script de changement de page et d'animation
-* Script de fonctionnement du jeux
-* Script d'input du joueurs
-* Script de passage d'information et de réglage de bug
-* Script de captage de NFC
-* Script de débug et de Stockage
+Ci-dessous vous aurez un exemple pour chaque catégorie de script.
+
+Plusieurs script peuvent être Dans la même catégorie
+
+* [Script d'affichage dynamique](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/script-infomon-UI)
+* [Script de changement de page et d'animation](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/script-Scroll)
+* [Script de fonctionnement du jeux](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Script-CatchManager)
+* [Script d'input du joueurs](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/script-Touch-Input)
+* [Script de passage d'information et de tutoriel](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Script-TutorielMinimal)
+* [Script de captage de NFC](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Script-NFC)
+* [Script de débug et de Stockage](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Script-InfodexManager)
 
 ## Tag NFC
 
