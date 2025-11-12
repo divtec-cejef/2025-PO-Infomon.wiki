@@ -1,63 +1,98 @@
-<h1>Script NFC</h1>
 
-<h2>Fonctionnalités</h2>
-<ul>
-<li>Gère les reçu d'information des Tags NFC pour les rediriger</li>
-<li>Contrôle les actions des tags et les informations a renvoyer</li>
-<li>Lancement d'événement changement de scène</li>
-<li>Utilisation du plugin de captage NFC et adaptation a notre code</li>
-</ul>
+## Fonctionnalités
 
-<h2>Installation</h2>
-<ol>
-<li>Créer un Panel <code>NFCTagPanel</code> dans la scène de Recherche</li>
-<li>Assigner le script <code>PokemonNFCReaderUI.cs</code></li>
-</ol>
+Lecture de tags NFC NDEF
+Gestion automatique du cycle de vie NFC
+Nettoyage forcé lors des transitions de scène
+Réinitialisation automatique après échec
+Gestion des états d'application (pause/reprise)
 
-<h2>Paramètres publics</h2>
+Configuration
+Composants requis
+<pre><code>GameObject NFC Reader
+├─ PokemonNFCReaderUI (Script)
+└─ UI Text (TextMeshProUGUI)</pre></code>
 
+## Paramètre
 Paramètre | Description
 -- | --
-catchButton | Bouton pour lancer la capture
-catchText | Texte affichant le nombre total de captures
-stateText | Texte d’état (“Attrape-le !”, “Tentative...”, etc.)
-successMaterial | Matériau appliqué lors d’une capture réussie
-CATCH_RATE | Taux de réussite (0–100)
-ARsession | Session AR à activer/désactiver
-XRorigin | Racine AR Foundation
-SWIPE_TRESHOLD / TIME_TRESHOLD | Réglages de sensibilité (non utilisés ici)
+uiText| Texte d'état de la lecture
 
-<h2>Fonctionnement</h2>
-<pre><code>1. L’Infocube est lancé via CubeThrower.cs
-2. Quand il entre en collision avec un Infomon, Catch() est appelé
-3. L’Infomon est réduit et animé
-4. Si la capture réussit, l’Infomon est sauvegardé
-5. La scène “Recherche” est chargée pour afficher la fiche</code></pre>
+### Installation
 
-<h2>API Publique</h2>
-<pre><code class="language-csharp">IEnumerator Catch()
-void onInfomonAppears(GameObject newInfomon)
-</code></pre>
+Créer un GameObject avec le script PokemonNFCReaderUI
+Assigner le TextMeshProUGUI pour l'affichage
+Le script s'initialise automatiquement au démarrage
 
-<h3>Exemple d’intégration :</h3>
-<pre><code class="language-csharp">void OnInfomonSpawned(GameObject infomon)
+Validation de tag
+Le système valide les tags contenant le texte "Backpack". Modifier dans OnNDEFReadFinished :
+<pre><code>if (!string.IsNullOrEmpty(payload) && payload.Contains("Backpack"))
 {
-    FindFirstObjectByType&lt;CatchManager&gt;().onInfomonAppears(infomon);
-}
+    validTagFound = true;
+    ShowOk();
+    break;
+}</pre></code>
+
+### Scène de destination
+Changer la scène chargée après validation :
+<pre><code>SceneManager.LoadScene("ARCatchScene");</code></pre>
+### Scènes avec réinitialisation NFC
+Modifier la liste des scènes déclenchant la réinitialisation :
+<pre><code>if (scene.name == "Recherche" || scene.name == "MainMenu" || scene.name == "NFCScene")
+```
+
+## États du système
+
+| État | Description |
+|------|-------------|
+| `isReading` | Lecture NFC active |
+| `sceneTransitionInProgress` | Transition de scène en cours |
+| `nfcInitializedThisSession` | NFC initialisé dans la session |
+
+## Cycle de vie
+```
+Start → InitializeNFC → Lecture active
+  ↓
+Scan réussi → ForceCleanupNFC → LoadScene
+  ↓
+OnSceneLoaded → InitializeNFC → Lecture active</code></pre>
+
+## Messages UI 
+Message | Situation
+-- | --
+"Scan NFC Tag..."| En attente de scan
+"Scan failed, try again..." | Échec de lecture
+"Invalid tag, try again..." | Tag non valide
+"OK ✅ Loading..." | Tag valide, chargement
+
+## Méthodes publiques
+<pre><code>public void ManualResetNFC()
+```
+
+Réinitialise manuellement le système NFC.
+
+## Débogage
+
+Les logs utilisent des emojis pour identifier rapidement l'état :
+
+- 🔵 OnEnable
+- 🟠 OnDisable
+- 🔴 OnDestroy
+- 🟡 Pause/Resume
+- 🟢 Initialisation
+- ✅ Succès
+- ❌ Erreur
+- 📱 Lecture NFC
+- 📄 Texte lu
+- 🔄 Reset/Retour
+
+## Gestion des erreurs
+
+Le système gère automatiquement :
+- Fermeture du dialogue NFC Android
+- Nettoyage lors des pauses d'application
+- Réinitialisation après échec
+- Prévention des lectures multiples simultanées
+
+---
 </code></pre>
-
-<h2>PlayerPrefs utilisés</h2>
-<ul>
-<li><code>Captured_[NomInfomon]</code> : Booléen de capture (1 = capturé)</li>
-<li><code>LastCapturedInfomon</code> : Nom du dernier Infomon capturé</li>
-<li><code>CatchCounter</code> : Nombre total de captures</li>
-</ul>
-
-<h2>Dépendances</h2>
-<ul>
-<li><code>CubeThrower</code> pour le lancer de cube</li>
-<li><code>InfomonIdentity</code> pour accéder aux données de l’Infomon</li>
-<li><code>InfodexManager</code> pour affichage après capture</li>
-</ul>
-
-<hr>
