@@ -42,14 +42,6 @@ infodexPanel | Panel principal de la grille
 detailPanel | Panel de fiche détaillée
 recherchePanel | Panel de recherche ou d’attente
 
-<h2>API Publique</h2>
-<pre><code class="language-csharp">public void RefreshInfodex()
-public void OnInfomonSelected(InfomonData data)
-public void ShowInfodex()
-public void ShowDetail()
-public void ShowRecherche()
-</code></pre>
-
 <h2>Fonctionnement</h2>
 <pre><code>1. Au démarrage, charge les captures via PlayerPrefs
 2. Si un Infomon vient d’être capturé, affiche sa fiche directement
@@ -61,10 +53,6 @@ public void ShowRecherche()
 <li><code>Captured_[NomInfomon]</code> : Booléen de capture</li>
 <li><code>LastCapturedInfomon</code> : Nom du dernier capturé</li>
 </ul>
-
-<h2>Exemple d’intégration</h2>
-<pre><code class="language-csharp">FindFirstObjectByType&lt;InfodexManager&gt;().RefreshInfodex();
-</code></pre>
 
 <h2>Dépendances</h2>
 <ul>
