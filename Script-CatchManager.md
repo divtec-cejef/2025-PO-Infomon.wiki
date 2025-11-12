@@ -37,11 +37,6 @@ SWIPE_TRESHOLD / TIME_TRESHOLD | Réglages de sensibilité (non utilisés ici)
 4. Si la capture réussit, l’Infomon est sauvegardé
 5. La scène “Recherche” est chargée pour afficher la fiche</code></pre>
 
-<h2>API Publique</h2>
-<pre><code class="language-csharp">IEnumerator Catch()
-void onInfomonAppears(GameObject newInfomon)
-</code></pre>
-
 <h2>PlayerPrefs utilisés</h2>
 <ul>
 <li><code>Captured_[NomInfomon]</code> : Booléen de capture (1 = capturé)</li>
