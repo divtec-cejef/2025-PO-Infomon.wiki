@@ -25,3 +25,4 @@ infodexPanel | le panel de détail de l'infomon
 2. La scène Recherche est désactivé si elle est activé et si aucun infomon capturé ne la lance pas.</code></pre>
 
 
+
