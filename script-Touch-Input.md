@@ -1,5 +1,3 @@
-<h1>Touch Input</h1>
-
 <h2>Fonctionnalités</h2>
 <ul>
 <li>Gère le placement et le repositionnement de l’Infomon en AR</li>
@@ -47,11 +45,6 @@ cylinderOffset | Décalage vertical de l’animation
 spawnDelay | Temps avant apparition effective de l’Infomon
 fadeDuration | Durée de l’effet de fondu à l’apparition
 
-<h2>API Publique</h2>
-<pre><code class="language-csharp">public void relocate()
-public void UpdateVisib()
-</code></pre>
-
 <h3><code>relocate()</code></h3>
 <p>Bascule entre le mode <strong>placement</strong> et le mode <strong>interaction</strong> :</p>
 <ul>
@@ -67,14 +60,6 @@ public void UpdateVisib()
 2. Le prefab d’animation (ex : cylindre) apparaît brièvement.
 3. L’Infomon est déplacé à la position choisie.
 4. Un fondu progressif rend l’objet visible (Fade In).
-</code></pre>
-
-<h2>Exemple d’intégration</h2>
-<pre><code class="language-csharp">// Réactive le mode de placement depuis un bouton UI
-public void OnPlaceButton()
-{
-    FindFirstObjectByType&lt;TouchInput&gt;().relocate();
-}
 </code></pre>
 
 <h2>Dépendances</h2>
