@@ -10,24 +10,21 @@ Capture-les et collectionne-les dans ton **Infodex** pour les analyser et permet
 
 ## Matériel
 
-| Matériel      | Quantité                          |
-|---------------|-----------------------------------|
-| Téléphone     | 3–4                               |
-| Réseau privé  | 1                                 |
-| Tag NFC       | environ 10-15                                |
-| Un grand écran| 1                                 |
-| Fausse herbe  | Suffisant pour plusieurs tables   |
+| Matériel             | Quantité                          |
+|----------------------|-----------------------------------|
+| Téléphone            | 2-3                               |
+| Tag NFC              | environ 10-15                     |
+| grotte imprimante 3d | 1-3                               |     
 
 
 ## Information du jeu
 
-Le jeu contiendra environ **10 Infomons** inspirés par différents objets, notions ou logiciels informatiques, avec des objets exclusifs à ce dernier (comme le débogueur, les DB ou des langages de prog).  
+Le jeu contiendra environ **7 Infomons** inspirés par différents objets, notions ou logiciels informatiques.
 Ils auront différents **types** (virus, bug, réseau, etc.) qui rajouteront un aspect informatique chez les Infomons.  
 
 Le jeu se conclut à la fin du temps imparti, même si le joueur a capturé tous les infomons.  
-S’il amasse des **infodollars**, il peut gagner davantage de points dans le classement.  
 
-Les téléphones capteront des **tags NFC** pour lancer la partie.  
+Les téléphones capteront des **tags NFC** pour lancer la capture d'un infomon.  
 
 ---
 
