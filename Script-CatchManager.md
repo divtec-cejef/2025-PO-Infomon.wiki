@@ -42,13 +42,6 @@ SWIPE_TRESHOLD / TIME_TRESHOLD | Réglages de sensibilité (non utilisés ici)
 void onInfomonAppears(GameObject newInfomon)
 </code></pre>
 
-<h3>Exemple d’intégration :</h3>
-<pre><code class="language-csharp">void OnInfomonSpawned(GameObject infomon)
-{
-    FindFirstObjectByType&lt;CatchManager&gt;().onInfomonAppears(infomon);
-}
-</code></pre>
-
 <h2>PlayerPrefs utilisés</h2>
 <ul>
 <li><code>Captured_[NomInfomon]</code> : Booléen de capture (1 = capturé)</li>
