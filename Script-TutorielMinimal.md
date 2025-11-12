@@ -34,37 +34,6 @@ highlightType | UIOverlay, WorldGlow ou Arrow
 panelName | Panel spécifique à activer
 deactivateOtherPanels | Désactive d'autres panels
 panelsToDeactivate | Noms séparés par virgules
-
-
-<h2>Types de Highlight</h2>
-<p><strong>UIOverlay</strong> : Overlay pulsant sur élément UI</p>
-<p><strong>WorldGlow</strong> : Halo lumineux sur objet 3D</p>
-<p><strong>Arrow</strong> : Flèche pointant vers l'élément</p>
-<h2>Intégration</h2>
-<h3>Notifier une capture</h3>
-<pre><code class="language-csharp">if (PersistentTutorialManager.Instance != null)
-{
-    PersistentTutorialManager.Instance.OnInfomonCaptured();
-}
-</code></pre>
-<h3>Notifier un spawn</h3>
-<pre><code class="language-csharp">if (PersistentTutorialManager.Instance != null)
-{
-    PersistentTutorialManager.Instance.OnInfocubeSpawned();
-}
-</code></pre>
-<h3>Définir un panel à ouvrir</h3>
-<pre><code class="language-csharp">if (PersistentTutorialManager.Instance != null)
-{
-    PersistentTutorialManager.Instance.SetNextPanelToOpen("InfodexPanel");
-}
-</code></pre>
-<h3>Forcer l'étape suivante</h3>
-<pre><code class="language-csharp">if (PersistentTutorialManager.Instance != null)
-{
-    PersistentTutorialManager.Instance.ForceNextStepExternally();
-}
-</code></pre>
 <h2>Exemple de configuration</h2>
 <pre><code>Étape 0 : MenuScene
 - Text: "Bienvenue ! Clique sur ce bouton pour capturer"
