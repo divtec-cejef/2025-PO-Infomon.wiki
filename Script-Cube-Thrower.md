@@ -27,23 +27,12 @@ cubeDistance | Distance du cube depuis la caméra
 burstThreshold | Seuil pour valider un mouvement de lancer
 recentTimeWindow | Fenêtre de calcul de la vitesse récente
 
-<h2>API Publique</h2>
-<pre><code class="language-csharp">public void LockCube()
-public void UnlockCube()
-public GameObject GetCube()
-</code></pre>
-
 <h2>Fonctionnement</h2>
 <pre><code>1. Le joueur touche le cube (tag "Infocube")
 2. Le cube suit le doigt pendant le mouvement
 3. Si le mouvement est assez rapide, une force est appliquée
 4. Le cube est lancé vers la direction du geste
 5. Si le cube retombe trop bas, il est réinitialisé</code></pre>
-
-<h2>Exemple d’intégration</h2>
-<pre><code class="language-csharp">CubeThrower cubeThrower = FindFirstObjectByType&lt;CubeThrower&gt;();
-cubeThrower.LockCube();   // Figer pendant la capture
-cubeThrower.UnlockCube(); // Réinitialiser après</code></pre>
 
 <h2>Dépendances</h2>
 <ul>
