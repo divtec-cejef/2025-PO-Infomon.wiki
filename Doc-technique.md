@@ -10,7 +10,7 @@ Table des matières :
 
 [Tag NFC](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#tag-nfc)
 
-[Fonctionnalité]((https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#fonctionnalite)
+[Fonctionnalité](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#fonctionnalite)
 
 ## Infomon
 
