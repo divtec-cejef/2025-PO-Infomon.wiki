@@ -1,5 +1,5 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><h1>📚 Système de Tutoriel Persistant</h1>
+<!--StartFragment--><html><head></head><body><h1>Système de Tutoriel Persistant</h1>
 <h2>Vue d'ensemble</h2>
 <p>Le système de tutoriel persistant permet de guider les joueurs à travers différentes scènes du jeu avec des instructions textuelles, des highlights visuels et une gestion automatique de la progression.</p>
 <h3>✨ Fonctionnalités principales</h3>
