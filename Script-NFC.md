@@ -1,4 +1,4 @@
-<h1>Catch Manager</h1>
+<h1>Script NFC</h1>
 
 <h2>Fonctionnalités</h2>
 <ul>
