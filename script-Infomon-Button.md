@@ -43,18 +43,6 @@ nameText | Nom affiché
 typeText | Type affiché
 questionMarkOverlay | Texture utilisée quand l’Infomon n’est pas capturé
 
-<h2>API Publique</h2>
-<pre><code class="language-csharp">public void Initialize(InfomonData data, InfodexManager parentManager, int index, bool captured)
-</code></pre>
-<p>Initialise le bouton avec les données de l’Infomon, le manager parent et son index.  
-Met à jour l’affichage selon l’état de capture.</p>
-
-<h2>Exemple d’intégration</h2>
-<pre><code class="language-csharp">var button = Instantiate(buttonPrefab, gridParent);
-button.GetComponent&lt;InfomonButton&gt;()
-      .Initialize(data, this, i, captured);
-</code></pre>
-
 <h2>Comportement du clic</h2>
 <pre><code>• Si l’Infomon est capturé → appel à InfodexManager.OnInfomonSelected(data)
 • Sinon → aucun effet (bloqué)
