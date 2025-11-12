@@ -1,4 +1,4 @@
-h1>Stat Bar</h1>
+
 
 <h2>Fonctionnalités</h2>
 <ul>
