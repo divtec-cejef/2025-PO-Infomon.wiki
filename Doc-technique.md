@@ -77,9 +77,9 @@ Le plugin est uniquement là pour intercepter la commande "Backpack" depuis les 
 - L'utilisateur fouille dans la grotte avec son téléphone.  
 - Si un **autocollant NFC** est trouvé, une **phase de capture** contre un **Infomon aléatoire** est lancée.  
 - L'utilisateur est prévenu par :  
-  - 📳 une **vibration du téléphone**  
+  - 📳 une **vibration du téléphone** 
   - 🔊 un **effet sonore**  
-![Exemple de fonctionnement](https://github.com/user-attachments/assets/b31254b1-9e44-4dab-bbc9-d8edb9251814)
+
+![Exemple de fonctionnement](https://github.com/user-attachments/assets/6e9e64e5-5884-42eb-9022-33d9c1ef7b36)
 ---
-##Fonctionnalité
 
