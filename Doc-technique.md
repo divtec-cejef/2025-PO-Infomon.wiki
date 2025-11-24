@@ -20,30 +20,31 @@ pour implémenter de nouveaux Infomons il faut donc :
 * la texture du modèle (souvent en .png)
 * Une description, le cas réel de l'infomon
 
-Les infomons dans le jeu sont animés et gérés de façon efficace et complexe. Pour des objets basiques une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons, des scripts et ajustement devront être faits sur Unity
+Les infomons dans le jeu sont animés et gérés de façon efficace et complexe. Pour des objets basiques une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons, des scripts et ajustement devront être effectués sur Unity
 
 ## Unity
 
 Dans Unity le projet contient une architecture simple et compréhensible rapidement : 
-* 1 scène de RA pour afficher les captures des infomons
+* 1 scène de **Réalité Augmentée** pour afficher les captures des infomons
 * 1 scène pour les différents menus
-* 1 scène pour reafficher les infomons capturé
+* 1 scène pour réafficher les infomons capturés
 
 
-Chaque menu est géré via l'aide d'un panel. Il y a : 
-* un panel pour la recherche
-* un panel pour l'Infodex
-* un panel pour la fiche technique des Infomons
+Chaque menu est géré à l'aide d'un panel. Il y a un panel pour : 
+* la recherche
+* l'Infodex
+* la fiche technique des Infomons
 
-Les panels s'activent et se désactivent via des boutons et des scripts qui les lies les uns aux autres.
+Voici une version corrigée et plus naturelle de la phrase :
+Les panneaux s'activent et se désactivent grâce à des boutons et à des scripts qui les relient les uns aux autres
 
 ## Script
 
-Les scripts sont séparé en plusieurs partie.
+Les scripts sont séparés en plusieurs parties
 
-Ci-dessous vous aurez un exemple pour chaque catégorie de script.
+Ci-dessous vous aurez un exemple pour chaque catégorie de script
 
-Plusieurs script peuvent être Dans la même catégorie
+Plusieurs script peuvent être dans la même catégorie :
 
 * [Script d'affichage dynamique](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/script-infomon-UI)
 * [Script de changement de page et d'animation](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/script-Scroll)
@@ -55,27 +56,26 @@ Plusieurs script peuvent être Dans la même catégorie
 
 ## Tag NFC
 
-Notre jeu **Pokémon en réalité augmentée** a pour objectif de réduire au maximum la barrière entre l’imaginaire et le réel.  
+Notre jeu **Pokémon en Réalité Augmentée** a pour objectif de réduire au maximum la barrière entre l’imaginaire et le réel  
 
-Dans ce but, nous avons pensé à recréer les fameuses **“Grotte de pokémons”** qui, dans les jeux de la licence, permettent de rencontrer des Pokémons.  
+Dans ce but, nous avons pensé à recréer les fameuses **“Grotte de Pokémons”** qui, dans les jeux de la licence, permettent de rencontrer des Pokémons  
 
-Pour cela, de la **Une grotte faite en imprimente 3D** sera disposée sur les tables, dans lesquelles seront cachés des **autocollants NFC**.  
-Une fois en contact avec les téléphones mis à disposition, ses autocollants déclencheront une **phase de capture** contre un Infomon.  
+Pour cela, **Une grotte faite en imprimante 3D** sera disposée sur les tables, dans lesquelles seront cachés des **autocollants NFC**  
+Une fois en contact avec le téléphone mis à disposition, ses autocollants déclencheront une **phase de capture** contre un Infomon
 
-La fausse Grotte en plastique sera donc un **moyen de rencontrer des Infomons**.  
+La fausse Grotte en plastique sera donc un **moyen de rencontrer (capturer) des Infomons**  
 
 ---
 
-Les tags NFC sont scannés nativement par les téléphones mais pour que unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin kotline. Le plugin est un **.aar** qui permet de tourner efficacement sur mobile.
+Les tags NFC sont scannés nativement par les téléphones mais pour que Unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin kotline. Le plugin est un **.aar** qui permet de tourner efficacement sur mobile
 
-Le plugin est uniquement là pour intercepter la commande "Backpack" depuis les tags NFC pour pouvoir utiliser cette appel il faut dans la logique du jeux travail sur ça.
-
+Le plugin est uniquement là pour intercepter la commande *Backpack* envoyée depuis les tags NFC. Pour pouvoir utiliser cet appel, la logique du jeu doit être adaptée en conséquence
 ---
 
 ## Mise en pratique
 
-- L'utilisateur fouille dans la grotte avec son téléphone.  
-- Si un **autocollant NFC** est trouvé, une **phase de capture** contre un **Infomon aléatoire** est lancée.  
+- L'utilisateur fouille dans la grotte avec son téléphone 
+- Si un **autocollant NFC** est trouvé, une **phase de capture** contre un **Infomon aléatoire** est lancée  
 - L'utilisateur est prévenu par :  
   - 📳 une **vibration du téléphone** 
   - 🔊 un **effet sonore**  
