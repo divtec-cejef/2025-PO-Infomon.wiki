@@ -9,7 +9,7 @@ Le projet donnera la possibilité de :
 - pouvoir expérimenter la technologie de la Réalité Augmentée
 - acquérir des connaissances informatiques dans un espace ludique
 
-## Voici les les différentes pages du Wiki : 
+## Voici les différentes pages du Wiki : 
 
 [Doc technique](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique)
 
