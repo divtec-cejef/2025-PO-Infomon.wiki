@@ -11,7 +11,7 @@
 <h2>Installation</h2>
 <ol>
 <li>Créer un GameObject avec le tag <code>Infocube</code></li>
-<li>Attacher un <code>Rigidbody</code> et sur un nouvel empty, attacher le script <code>CubeThrower.cs</code></li>
+<li>Attacher un <code>Rigidbody</code>, et sur un nouvel empty attacher le script <code>CubeThrower.cs</code></li>
 <li>Assigner le composant <code>AimAssist</code> sur le même objet</li>
 <li>Configurer les valeurs dans l’inspecteur : vitesses, distances, etc.</li>
 </ol>
