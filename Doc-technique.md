@@ -16,11 +16,16 @@ Table des matières :
 
 Les infomons sont modélisés depuis Blockbench mais tout les objets qui possèdent l'extension **.fbx** peuvent être utilisé 
 pour implémenter de nouveaux Infomons il faut donc :
-* un .fbx
-* la texture du modèle (souvent en .png)
-* Une description, le cas réel de l'infomon
+* Un .fbx
+* La texture du modèle (souvent en .png)
+* Les informations de l'Infomon (son nom, son type, sa description, son inspiration de la vie réelle, etc.) à afficher dans le dex
 
-Les infomons dans le jeu sont animés et gérés de façon efficace et complexe. Pour des objets basiques une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons, des scripts et ajustement devront être effectués sur Unity
+Les infomons dans le jeu sont animés et gérés de façon efficace et complexe. Pour des objets basiques une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons ainsi que les rendre fonctionnels dans le jeu, des scripts et ajustement devront être effectués sur Unity, tels que : 
+* Un prefab variant créé depuis le fbx
+* Les différents composants mis sur le fbx (regarder les autres infomons pour référence)
+* Une hitbox ajustée à la taille du modèle (elle doit couvrir le corps principal du modèle, c'est ok de la faire relativement petite car un léger aim assist a été mis en place) 
+* Un animateur Unity gérant les animations (copier depuis un autre Infomon et remplacer par les bonnes animations et masques)
+* Un masque pour gérer les quirks
 
 ## Unity
 
