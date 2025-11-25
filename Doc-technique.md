@@ -35,13 +35,12 @@ Dans Unity le projet contient une architecture simple et compréhensible rapidem
 * 1 scène pour réafficher les infomons capturés
 
 
-Chaque menu est géré à l'aide d'un panel. Il y a un panel pour : 
+Chaque menu est géré à l'aide d'un panneau. Il y a un panneau pour : 
 * la recherche
 * l'Infodex
 * la fiche technique des Infomons
 
-Voici une version corrigée et plus naturelle de la phrase :
-Les panneaux s'activent et se désactivent grâce à des boutons et à des scripts qui les relient les uns aux autres
+Les panneaux s'activent et se désactivent grâce à des boutons et à des scripts qui les relient les uns aux autres.
 
 ## Script
 
@@ -72,7 +71,7 @@ La fausse Grotte en plastique sera donc un **moyen de rencontrer (capturer) des 
 
 ---
 
-Les tags NFC sont scannés nativement par les téléphones mais pour que Unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin kotline. Le plugin est un **.aar** qui permet de tourner efficacement sur mobile
+Les tags NFC sont scannés nativement par les téléphones mais pour que Unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin Kotlin. Le plugin est un **.aar** qui permet de tourner efficacement sur mobile
 
 Le plugin est uniquement là pour intercepter la commande *Backpack* envoyée depuis les tags NFC. Pour pouvoir utiliser cet appel, la logique du jeu doit être adaptée en conséquence
 ---
