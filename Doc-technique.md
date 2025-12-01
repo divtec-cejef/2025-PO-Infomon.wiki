@@ -12,10 +12,19 @@ Table des matières :
 
 [Fonctionnalité](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#fonctionnalite)
 
+## [Blockbench](https://www.blockbench.net/)
+
+Blockbench est un logiciel libre et open source de modélisation 3D low-poly, et c'est le logiciel utilisé dans ce projet pour créer les apparences des différents Infomons. Les bases des modèles 3D ont été pris depuis ce [repo Gitlab](https://gitlab.com/cable-mc/cobblemon-assets/-/tree/master/blockbench/pokemon). 
+
+Lors de la création d'un Infomon, il faut d'abord une idée, puis il faut sélectionner le modèle le plus adéquat parmi ceux du repo et télécharger le fichier Blockbench. Il faut également prendre soin de vérifier à l'intérieur de Blockbench que le modèle 3D a bien des animations (certains n'en ont pas encore). 
+
+Ensuite, il faut modifier le modèle dans Blockbench et modifier la texture. Pour une modification un peu plus poussée et plus simple, peut-être utiliser un logiciel d'éditeur d'images externe tel que Gimp. 
+
+Lorsque le modèle est prêt, exporter en format FBX ASCII (et non-binaire car il ne fonctionne pas encore très bien). Il faut également sauvegarder l'image et importer ces 2 fichiers dans Unity.
+
 ## Infomon
 
-Les infomons sont modélisés depuis [Blockbench](https://www.blockbench.net/) mais tout les objets qui possèdent l'extension **.fbx** peuvent être utilisé 
-pour implémenter de nouveaux Infomons il faut donc :
+Les infomons sont modélisés depuis [Blockbench](https://www.blockbench.net/), mais tout les objets qui possèdent l'extension **.fbx** peuvent être utilisés. Pour implémenter de nouveaux Infomons il faut donc :
 * Un .fbx
 * La texture du modèle (souvent en .png)
 * Les informations de l'Infomon (son nom, son type, sa description, son inspiration de la vie réelle, etc.) à afficher dans l'infodex
