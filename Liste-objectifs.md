@@ -20,3 +20,21 @@ Description : Un infomon semblable à un câble vivant, muni d’yeux-lentilles 
 * Brume-Seed
 Type : Cloud
 Description : Un nuage numérique qui stocke des copies tronquées d’autres infomons. Il peut projeter des clones holographiques et restaurer ses copies depuis le “cloud” si détruit.
+* Fogworm
+Type : Virus / Cloud (hybride)
+Description : Apparence d’un ver flou composé de données compressées. Il se cache dans les services cloud et se propage lorsque la victime synchronise ses fichiers. Très dangereux dans les environnements partagés.
+* Switchshade
+Type : Réseau
+Description : Ombre furtive qui vit dans les routeurs et switchs. Change d’adresse MAC comme de chemise et peut usurper l’identité d’un autre infomon pour semer la confusion.
+* Quarantino
+Type : Virus
+Description : Infomon prudent qui se nourrit des processus instables. Il enrobe sa proie d’un cocon protecteur puis la digère ligne par ligne en purgeant ses défenses.
+* Meshling
+Type : Réseau / Cloud (hybride)
+Description : Petit automate composé de mailles (mesh) qui orchestre la communication entre clouds et clients. Il peut relayer buffs et debuffs via des “routes” temporaires.
+* StormCache
+Type : Cloud
+Description : Tempête compacte de caches et fragments de sessions. À l’attaque, elle libère des rafales de requêtes qui submergent la cible, provoquant erreurs et latence.
+* Handshake
+Type : Réseau
+Description : Un infomon poli en surface — il négocie connexions, puis, si le protocole est faible, il installe une porte dérobée pour laisser passer ses compagnons. Très rusé dans les topologies complexes.
