@@ -13,7 +13,7 @@ Capture-les et collectionne-les dans ton **Infodex** pour les analyser et permet
 | Matériel             | Quantité                          |
 |----------------------|-----------------------------------|
 | Téléphone            | 1                                 |
-| Tag NFC              | environ 10                        |
+| Tag NFC              | environ 5–10                        |
 | grotte imprimante 3d | 1                                 |     
 
 
