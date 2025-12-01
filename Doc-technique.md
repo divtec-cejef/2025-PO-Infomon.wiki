@@ -14,11 +14,11 @@ Table des matières :
 
 ## Infomon
 
-Les infomons sont modélisés depuis Blockbench mais tout les objets qui possèdent l'extension **.fbx** peuvent être utilisé 
+Les infomons sont modélisés depuis [Blockbench](https://www.blockbench.net/) mais tout les objets qui possèdent l'extension **.fbx** peuvent être utilisé 
 pour implémenter de nouveaux Infomons il faut donc :
 * Un .fbx
 * La texture du modèle (souvent en .png)
-* Les informations de l'Infomon (son nom, son type, sa description, son inspiration de la vie réelle, etc.) à afficher dans le dex
+* Les informations de l'Infomon (son nom, son type, sa description, son inspiration de la vie réelle, etc.) à afficher dans l'infodex
 
 Les infomons dans le jeu sont animés et gérés de façon efficace et complexe. Pour des objets basiques une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons ainsi que les rendre fonctionnels dans le jeu, des scripts et ajustement devront être effectués sur Unity, tels que : 
 * Un prefab variant créé depuis le fbx
@@ -26,10 +26,11 @@ Les infomons dans le jeu sont animés et gérés de façon efficace et complexe.
 * Une hitbox ajustée à la taille du modèle (elle doit couvrir le corps principal du modèle, c'est ok de la faire relativement petite car un léger aim assist a été mis en place) 
 * Un animateur Unity gérant les animations (copier depuis un autre Infomon et remplacer par les bonnes animations et masques)
 * Un masque pour gérer les quirks
+* Les rajouter dans les Gestionnaire de placement et de capture dans les scène ARCatch et ARPlace
 
 ## Unity
 
-Dans Unity le projet contient une architecture simple et compréhensible rapidement : 
+Dans [Unity](https://unity.com/fr/download) le projet contient une architecture simple et compréhensible rapidement : 
 * 1 scène de **Réalité Augmentée** pour afficher les captures des infomons
 * 1 scène pour les différents menus
 * 1 scène pour réafficher les infomons capturés
@@ -71,9 +72,9 @@ La fausse Grotte en plastique sera donc un **moyen de rencontrer (capturer) des 
 
 ---
 
-Les tags NFC sont scannés nativement par les téléphones mais pour que Unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin Kotlin. Le plugin est un **.aar** qui permet de tourner efficacement sur mobile
+Les tags NFC sont scannés nativement par les téléphones mais pour que Unity capte les signaux NFC il faut traduire les signaux vers Unity via un plugin Kotlin. Le plugin est un **.aar** qui permet de tourner efficacement sur mobile. Le plugin est configuré et fonctionnel. Il faut juste **ne pas toucher** le panel NFC de la scène Recherche.
 
-Le plugin est uniquement là pour intercepter la commande *Backpack* envoyée depuis les tags NFC. Pour pouvoir utiliser cet appel, la logique du jeu doit être adaptée en conséquence
+Le plugin est uniquement là pour intercepter le Texte *Backpack* envoyée depuis les tags NFC. Pour pouvoir utiliser cet appel, la logique du jeu doit être adaptée en conséquence.
 ---
 
 ## Mise en pratique
