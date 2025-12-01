@@ -2,6 +2,8 @@
 
 Table des matières : 
 
+[Blockbench](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#blockbench)
+
 [Infomon](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#infomon)
 
 [Unity](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#unity)
@@ -20,7 +22,7 @@ Lors de la création d'un Infomon, il faut d'abord une idée, puis il faut séle
 
 Ensuite, il faut modifier le modèle dans Blockbench et modifier la texture. Pour une modification un peu plus poussée et plus simple, peut-être utiliser un logiciel d'éditeur d'images externe tel que Gimp. 
 
-Lorsque le modèle est prêt, exporter en format FBX ASCII (et non-binaire car il ne fonctionne pas encore très bien). Il faut également sauvegarder l'image et importer ces 2 fichiers dans Unity.
+Lorsque le modèle est prêt, exporter en format FBX ASCII (et non binaire car il ne fonctionne pas encore très bien). Il faut également sauvegarder l'image et importer ces 2 fichiers dans Unity.
 
 ## Infomon
 
