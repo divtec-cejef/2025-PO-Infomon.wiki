@@ -18,9 +18,9 @@ Table des matières :
 
 Blockbench est un logiciel libre et open source de modélisation 3D low-poly, et c'est le logiciel utilisé dans ce projet pour créer les apparences des différents Infomons. Les bases des modèles 3D ont été pris depuis ce [repo Gitlab](https://gitlab.com/cable-mc/cobblemon-assets/-/tree/master/blockbench/pokemon). 
 
-Lors de la création d'un Infomon, il faut d'abord une idée, puis il faut sélectionner le modèle le plus adéquat parmi ceux du repo et télécharger le fichier Blockbench. Il faut également prendre soin de vérifier à l'intérieur de Blockbench que le modèle 3D a bien des animations (certains n'en ont pas encore). 
+Lors de la création d'un Infomon, il faut d'abord une idée, puis il faut sélectionner le modèle le plus adéquat parmi ceux du repos et télécharger le fichier Blockbench. Il faut également prendre soin de vérifier à l'intérieur de Blockbench que le modèle 3D a bien des animations (certains n'en ont pas encore). 
 
-Ensuite, il faut modifier le modèle dans Blockbench et modifier la texture. Pour une modification un peu plus poussée et plus simple, peut-être utiliser un logiciel d'éditeur d'images externe tel que Gimp. 
+Ensuite, il faut modifier le modèle dans Blockbench et modifier la texture. Pour une modification un peu plus poussée et plus simple, peut-être utiliser un logiciel d'éditeur d'images externe par exemple Gimp. 
 
 Lorsque le modèle est prêt, exporter en format FBX ASCII (et non binaire car il ne fonctionne pas encore très bien). Il faut également sauvegarder l'image et importer ces 2 fichiers dans Unity.
 
@@ -29,15 +29,17 @@ Lorsque le modèle est prêt, exporter en format FBX ASCII (et non binaire car i
 Les infomons sont modélisés depuis [Blockbench](https://www.blockbench.net/), mais tout les objets qui possèdent l'extension **.fbx** peuvent être utilisés. Pour implémenter de nouveaux Infomons il faut donc :
 * Un .fbx
 * La texture du modèle (souvent en .png)
-* Les informations de l'Infomon (son nom, son type, sa description, son inspiration de la vie réelle, etc.) à afficher dans l'infodex
+* Les informations de l'Infomon (son nom, son type, sa description, son inspiration de la vie réelle, etc.) à afficher dans l'infodex (exemple : un cheval de Troie)
 
-Pour des objets basiques une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons ainsi que les rendre fonctionnels dans le jeu, des scripts et ajustement devront être effectués sur Unity, tels que : 
+Pour des objets basiques : une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons ainsi que les rendre fonctionnels dans le jeu, des scripts et ajustements devront être effectués sur Unity, tels que : 
 * Un prefab variant créé depuis le fbx
-* Les différents composants mis sur le fbx (regarder les autres infomons pour référence)
+* Les différents composants mis sur le fbx (regarder les autres infomons comme référence)
 * Une hitbox ajustée à la taille du modèle (elle doit couvrir le corps principal du modèle, c'est ok de la faire relativement petite car un léger aim assist a été mis en place) 
 * Un animateur Unity gérant les animations (copier depuis un autre Infomon et remplacer par les bonnes animations et masques)
 * Un masque pour gérer les quirks (animations qui cassent la monotonie des animations d'idling des Infomons à intervalles irréguliers) 
 * Les rajouter dans les Gestionnaire de placement et de capture dans les scène ARCatch et ARPlace
+
+**!!! Il arrive que des textures clip (qui s'entrechoquent / rentrent les unes dans les autres ) à l'intérieur du modèle une fois rajouté en jeu. Il suffit d'en supprimer le maximum afin d'avoir un modèle propre.** 
 
 ## Unity
 
@@ -50,7 +52,7 @@ Dans [Unity](https://unity.com/fr/download) le projet contient une architecture 
 Chaque menu est géré à l'aide d'un panneau. Il y a un panneau pour : 
 * la recherche
 * l'Infodex
-* la fiche technique des Infomons
+* la fiche technique (contenant les informations) sur chaque Infomons
 
 Les panneaux s'activent et se désactivent grâce à des boutons et à des scripts qui les relient les uns aux autres.
 
