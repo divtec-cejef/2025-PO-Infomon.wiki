@@ -12,4 +12,4 @@ Repérer le bouton dans la hiérarchie de la scène capture et changer sa couleu
 Repérer le préfab Infocube dans les fichiers du projet. Changer sa couleur ou importer un nouveau modèle 3D puis remplacer le modèle existant dans le préfab. Se référer à la doc Unity ou à une IA en cas de difficulté ou pour connaître comment fonctionne Unity (notamment les préfabs).
 
 ## Ajouter un Infomon
-Se référer au chapitre des Infomons de la doc technique pour le processus d'implémentation d'Infomon complet. 
+Se référer au chapitre des [Infomons](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique#infomon) de la doc technique pour le processus d'implémentation d'Infomon complet. 
