@@ -36,7 +36,7 @@ Pour des objets basiques une simple exportation des 2 objets cités au dessus su
 * Les différents composants mis sur le fbx (regarder les autres infomons pour référence)
 * Une hitbox ajustée à la taille du modèle (elle doit couvrir le corps principal du modèle, c'est ok de la faire relativement petite car un léger aim assist a été mis en place) 
 * Un animateur Unity gérant les animations (copier depuis un autre Infomon et remplacer par les bonnes animations et masques)
-* Un masque pour gérer les quirks
+* Un masque pour gérer les quirks (animations qui cassent la monotonie des animations d'idling des Infomons à intervalles irréguliers) 
 * Les rajouter dans les Gestionnaire de placement et de capture dans les scène ARCatch et ARPlace
 
 ## Unity
