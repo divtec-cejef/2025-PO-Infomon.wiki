@@ -31,7 +31,7 @@ Les infomons sont modélisés depuis [Blockbench](https://www.blockbench.net/), 
 * La texture du modèle (souvent en .png)
 * Les informations de l'Infomon (son nom, son type, sa description, son inspiration de la vie réelle, etc.) à afficher dans l'infodex
 
-Les infomons dans le jeu sont animés et gérés de façon efficace et complexe. Pour des objets basiques une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons ainsi que les rendre fonctionnels dans le jeu, des scripts et ajustement devront être effectués sur Unity, tels que : 
+Pour des objets basiques une simple exportation des 2 objets cités au dessus suffisent. Pour une bonne gestion des animations ou des tailles d'Infomons ainsi que les rendre fonctionnels dans le jeu, des scripts et ajustement devront être effectués sur Unity, tels que : 
 * Un prefab variant créé depuis le fbx
 * Les différents composants mis sur le fbx (regarder les autres infomons pour référence)
 * Une hitbox ajustée à la taille du modèle (elle doit couvrir le corps principal du modèle, c'est ok de la faire relativement petite car un léger aim assist a été mis en place) 
