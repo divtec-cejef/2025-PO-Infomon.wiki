@@ -11,9 +11,13 @@ Le projet donnera la possibilité de :
 
 ## Voici les différentes pages du Wiki : 
 
+[Installation](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Installation)
+
 [Doc technique](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Doc-technique)
 
 [Déroulement du stand](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/D%C3%A9roulement-du-stand)
+
+[Objectifs pour groupe recevant notre projet](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Liste-objectifs)
 
 [Information de base](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Information-de-base-du-stand)
 
