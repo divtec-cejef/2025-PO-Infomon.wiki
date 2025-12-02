@@ -6,7 +6,7 @@
 
 # Mise en place et build
 1. Installer les logiciels
-2. Cloner le projet
+2. Cloner le projet avec Github Desktop
 3. Ouvrir le projet dans Unity
 4. Réaliser les modifications
 5. Brancher le téléphone en USB (préférablement haut-débit) 
