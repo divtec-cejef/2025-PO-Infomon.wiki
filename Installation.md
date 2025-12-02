@@ -4,6 +4,8 @@
 * IDE : [Visual Studio](https://visualstudio.microsoft.com/fr/), dernière version
 * Gestion de version : [Github Desktop](https://desktop.github.com/download/)
 
+Veuillez noter que certains de ces logiciels ne sont pas strictement nécessaires selon ce que vous avez besoin de faire avec le projet.
+
 # Mise en place et build
 1. Installer les logiciels
 2. Cloner le projet avec Github Desktop
