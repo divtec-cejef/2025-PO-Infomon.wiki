@@ -12,9 +12,7 @@ Veuillez noter que certains de ces logiciels ne sont pas strictement nécessaire
 3. Ouvrir le projet dans Unity
 4. Réaliser les modifications
 5. Brancher le téléphone en USB (préférablement haut-débit)
-
-*Optionnel : Installer "Unity Remote" sur le téléphone pour tester directement depuis l'éditeur Unity (test rudimentaire sans RA)*
-
+5. *Optionnel : Installer "Unity Remote" sur le téléphone pour tester directement depuis l'éditeur Unity (test rudimentaire sans RA)*
 6. S'assurer que le téléphone a les options de développement activées et le débogage USB activé
 7. Se rendre dans "Build Profiles" et s'assurer que le téléphone est bien détecté et sélectionné comme cible
 8. Réaliser un "Build and Run" dans Unity (dans les menus en haut à gauche ou en appuyant sur le raccourci clavier Ctrl + B)
