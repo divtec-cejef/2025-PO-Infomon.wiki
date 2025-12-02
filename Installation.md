@@ -2,6 +2,7 @@
 * Modèles 3D : [Blockbench](https://www.blockbench.net/downloads), dernière version
 * Développement : [Unity](https://unity.com/fr/download), Version 6000.1.6f1 (cette version a une vulnérabilité, mais puisqu'on ne publie pas l'application ce n'est pas un problème)
 * IDE : [Visual Studio](https://visualstudio.microsoft.com/fr/), dernière version
+* Gestion de version : [Github Desktop](https://desktop.github.com/download/)
 
 # Mise en place
 1. Installer les logiciels
