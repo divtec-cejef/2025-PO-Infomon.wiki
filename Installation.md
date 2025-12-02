@@ -4,7 +4,7 @@
 * IDE : [Visual Studio](https://visualstudio.microsoft.com/fr/), dernière version
 * Gestion de version : [Github Desktop](https://desktop.github.com/download/)
 
-# Mise en place
+# Mise en place et build
 1. Installer les logiciels
 2. Cloner le projet
 3. Ouvrir le projet dans Unity
