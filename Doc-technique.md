@@ -39,7 +39,7 @@ Pour des objets basiques : une simple exportation des 2 objets cités au dessus 
 * Un masque pour gérer les quirks (animations qui cassent la monotonie des animations d'idling des Infomons à intervalles irréguliers) 
 * Les rajouter dans les Gestionnaire de placement et de capture dans les scène ARCatch et ARPlace
 
-**!!! Il arrive que des textures clip (qui s'entrechoquent / rentrent les unes dans les autres ) à l'intérieur du modèle une fois rajouté en jeu. Il suffit d'en supprimer le maximum afin d'avoir un modèle propre.** 
+**!!! Il arrive que des faces clip (qui s'entrechoquent / rentrent les unes dans les autres ) à l'intérieur du modèle une fois rajouté en jeu. Il suffit d'en supprimer le maximum afin d'avoir un modèle propre. Cela semble être un problème avec l'exportation de Blockbench en FBX.** 
 
 ## Unity
 
@@ -74,9 +74,9 @@ Plusieurs script peuvent être dans la même catégorie :
 
 ## Tag NFC
 
-Notre jeu **Pokémon en Réalité Augmentée** a pour objectif de réduire au maximum la barrière entre l’imaginaire et le réel  
+Notre jeu **Pokémon en Réalité Augmentée** a pour objectif de réduire au maximum la barrière entre le virtuel et le réel.  
 
-Dans ce but, nous avons pensé à recréer les fameuses **“Grotte de Pokémons”** qui, dans les jeux de la licence, permettent de rencontrer des Pokémons  
+Dans ce but, nous avons pensé à recréer les **“Grotte de Pokémons”** qui, dans les jeux de la licence, permettent de rencontrer des Pokémons.
 
 Pour cela, **Une grotte faite en imprimante 3D** sera disposée sur les tables, dans lesquelles seront cachés des **autocollants NFC**  
 Une fois en contact avec le téléphone mis à disposition, ses autocollants déclencheront une **phase de capture** contre un Infomon
