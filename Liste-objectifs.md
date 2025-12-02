@@ -1,5 +1,7 @@
 # Objectifs
 
+Si ce n'est pas déjà fait, pensez à lire avant tout la page d'[installation](https://github.com/divtec-cejef/2025-PO-Infomon/wiki/Installation).
+
 Voici quelques objectifs qu'il serait intéressant d'atteindre afin de tester l'efficacité de la doc :
 1. Changer la couleur du bouton "Déplacer".
 2. Changer le modèle ou la couleur de l'Infocube.
