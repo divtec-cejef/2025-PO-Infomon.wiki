@@ -1,6 +1,6 @@
 # Logiciels à télécharger pour manipuler le projet
 * Modèles 3D : [Blockbench](https://www.blockbench.net/downloads), dernière version (à noter qu'on peut également simplement utiliser la version web si on ne veut pas l'installer)
-* Développement : [Unity](https://unity.com/fr/download), Version 6000.1.6f1 (cette version a une vulnérabilité, mais puisqu'on ne publie pas l'application ce n'est pas un problème)
+* Développement : [Unity](https://unity.com/fr/download), Version 6000.1.6f1 (cette version a une vulnérabilité, mais puisqu'on ne publie pas l'application ce n'est pas un problème). Notez qu'il faut d'abord installer Unity Hub avant de pouvoir sélectionner la version de l'éditeur à installer.
 * IDE : [Visual Studio](https://visualstudio.microsoft.com/fr/), dernière version (installé automatiquement avec Unity, bien prendre les outils Android)
 * Gestion de version : [Github Desktop](https://desktop.github.com/download/), dernière version
 
